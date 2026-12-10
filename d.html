@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ديفورا | Dévora - عالم الجمال</title>
+    <link rel="stylesheet" href="d.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <p>✨ شحن مجاني للطلبات فوق 500 ج.م | خصم 15% على أول طلب ✨</p>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">💄</span>
+                <div class="logo-text">
+                    <h1>ديفورا</h1>
+                    <span>Dévora Cosmetics</span>
+                </div>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#products">المنتجات</a></li>
+                    <li><a href="#categories">الأقسام</a></li>
+                    <li><a href="#about">من نحن</a></li>
+                    <li><a href="#contact">تواصلي معنا</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" id="searchBtn" title="بحث">🔍</button>
+                <button class="cart-btn" id="cartBtn">
+                    🛍️ <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <div class="menu-toggle" id="menuToggle">☰</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge">✨ مجموعة جديدة 2025</span>
+                <h2>جمالك يبدأ من <span>ديفورا</span></h2>
+                <p>اكتشفي تشكيلة فاخرة من مستحضرات التجميل والعناية بالبشرة من أفضل الماركات العالمية، لتمنحي نفسك إطلالة ساحرة كل يوم.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" id="shopBtn">تسوقي الآن 💖</button>
+                    <button class="btn-secondary" id="offersBtn">العروض الخاصة 🎁</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <strong>+500</strong>
+                        <span>منتج أصلي</span>
+                    </div>
+                    <div class="stat">
+                        <strong>+10K</strong>
+                        <span>عميلة سعيدة</span>
+                    </div>
+                    <div class="stat">
+                        <strong>+50</strong>
+                        <span>ماركة عالمية</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-main-card">
+                    <div class="makeup-display">💋</div>
+                    <div class="product-tag tag-1">💅 ملمع شفاه</div>
+                    <div class="product-tag tag-2">✨ سيروم</div>
+                    <div class="product-tag tag-3">🌸 عطر</div>
+                </div>
+                <div class="floating-badge fb-1">🌟</div>
+                <div class="floating-badge fb-2">💎</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature">
+                    <span class="feature-icon">✅</span>
+                    <div>
+                        <h3>منتجات أصلية 100%</h3>
+                        <p>ضمان الأصالة من المصدر</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🚚</span>
+                    <div>
+                        <h3>شحن سريع</h3>
+                        <p>توصيل خلال 48 ساعة</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">💳</span>
+                    <div>
+                        <h3>دفع آمن</h3>
+                        <p>عند الاستلام أو أونلاين</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">💬</span>
+                    <div>
+                        <h3>استشارة مجانية</h3>
+                        <p>خبراء تجميل لمساعدتك</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title">تسوقي حسب القسم</h2>
+            <p class="section-subtitle">اختاري القسم المفضل لديك</p>
+            <div class="categories-grid">
+                <div class="category-card" data-category="makeup">
+                    <div class="category-icon">💄</div>
+                    <h3>مكياج</h3>
+                    <p>أحمر شفاه، كحل، فاونديشن</p>
+                </div>
+                <div class="category-card" data-category="skincare">
+                    <div class="category-icon">🧴</div>
+                    <h3>العناية بالبشرة</h3>
+                    <p>سيروم، مرطبات، واقي شمس</p>
+                </div>
+                <div class="category-card" data-category="fragrance">
+                    <div class="category-icon">🌸</div>
+                    <h3>عطور</h3>
+                    <p>عطور نسائية فاخرة</p>
+                </div>
+                <div class="category-card" data-category="haircare">
+                    <div class="category-icon">💇‍♀️</div>
+                    <h3>العناية بالشعر</h3>
+                    <p>شامبو، زيوت، ماسكات</p>
+                </div>
+                <div class="category-card" data-category="nails">
+                    <div class="category-icon">💅</div>
+                    <h3>الأظافر</h3>
+                    <p>طلاء، علاجات، أدوات</p>
+                </div>
+                <div class="category-card" data-category="accessories">
+                    <div class="category-icon">🎀</div>
+                    <h3>إكسسوارات</h3>
+                    <p>فرش، مرايا، حقائب</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">الأكثر مبيعاً</h2>
+            <p class="section-subtitle">منتجات اختارتها عميلاتنا بعناية</p>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="makeup">مكياج</button>
+                <button class="filter-btn" data-filter="skincare">عناية بالبشرة</button>
+                <button class="filter-btn" data-filter="fragrance">عطور</button>
+                <button class="filter-btn" data-filter="haircare">عناية بالشعر</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <section class="promo">
+        <div class="container promo-content">
+            <div class="promo-text">
+                <span class="promo-badge">🎁 عرض محدود</span>
+                <h2>خصم 25% على مجموعة العناية بالبشرة</h2>
+                <p>استخدمي كود <strong>GLOW25</strong> عند الدفع</p>
+            </div>
+            <button class="btn-primary" id="promoBtn">اكتشفي العرض</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container about-content">
+            <div class="about-image">
+                <div class="about-circle">💖</div>
+                <div class="about-badge">منذ 2018</div>
+            </div>
+            <div class="about-text">
+                <h2 class="section-title right">قصتنا مع ديفورا</h2>
+                <p>بدأت رحلة <strong>ديفورا</strong> من شغف حقيقي بالجمال وإيمان بأن كل امرأة تستحق أن تشعر بالثقة والتألق. منذ عام 2018، ونحن نقدم لكِ أفضل منتجات التجميل والعناية من أشهر الماركات العالمية.</p>
+                <p>نختار كل منتج بعناية فائقة لضمان الجودة والأصالة، ونحرص على تقديم استشارات تجميلية مجانية تساعدك على اختيار ما يناسب بشرتك واحتياجاتك.</p>
+                <ul class="about-list">
+                    <li>✅ منتجات أصلية من موزعين معتمدين</li>
+                    <li>✅ فريق خبراء تجميل متخصص</li>
+                    <li>✅ سياسة استرجاع مرنة خلال 14 يوم</li>
+                    <li>✅ عينات مجانية مع كل طلب</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">ماذا قالت عميلاتنا</h2>
+            <p class="section-subtitle">آراء حقيقية من عميلات سعيدات</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"منتجات أصلية وسريعة التوصيل. السيروم غيّر بشرتي تماماً! أنصح كل بنت تجرب ديفورا."</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">👩</div>
+                        <div>
+                            <strong>سارة أحمد</strong>
+                            <span>عميلة منذ 2020</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"خدمة عملاء راقية جداً، ساعدوني أختار الفاونديشن المناسب. التغليف فخم والأسعار معقولة."</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">👩‍🦱</div>
+                        <div>
+                            <strong>منة محمود</strong>
+                            <span>عميلة منذ 2021</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"أفضل محل كوزماتيكس تعاملت معه. العطور أصلية والخصومات دايماً موجودة. تسلم ديفورا!"</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">👩‍🦰</div>
+                        <div>
+                            <strong>نورهان سامي</strong>
+                            <span>عميلة منذ 2019</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container newsletter-content">
+            <h2>اشتركي في نشرتنا البريدية</h2>
+            <p>كوني أول من يعرف عن المنتجات الجديدة والعروض الحصرية</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="بريدك الإلكتروني" required>
+                <button type="submit" class="btn-primary">اشتراك</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">تواصلي معنا</h2>
+            <p class="section-subtitle">فريقنا جاهز لمساعدتك</p>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <h4>العنوان</h4>
+                            <p>شارع التحرير، وسط البلد، القاهرة</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📞</span>
+                        <div>
+                            <h4>الهاتف</h4>
+                            <p>+20 100 123 4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">✉️</span>
+                        <div>
+                            <h4>البريد الإلكتروني</h4>
+                            <p>hello@devora.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">🕐</span>
+                        <div>
+                            <h4>ساعات العمل</h4>
+                            <p>يومياً من 10 ص إلى 10 م</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="اسمك الكريم" required>
+                    <input type="email" placeholder="بريدك الإلكتروني" required>
+                    <input type="tel" placeholder="رقم الهاتف">
+                    <textarea placeholder="رسالتك..." rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">إرسال الرسالة ✉️</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <div class="logo">
+                    <span class="logo-icon">💄</span>
+                    <h1>ديفورا</h1>
+                </div>
+                <p>عالمكِ للجمال والعناية — منتجات أصلية، أسعار مميزة، وخدمة راقية.</p>
+                <div class="social">
+                    <a href="#" title="فيسبوك">📘</a>
+                    <a href="#" title="انستجرام">📷</a>
+                    <a href="#" title="تيك توك">🎵</a>
+                    <a href="#" title="واتساب">💬</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#products">المنتجات</a></li>
+                    <li><a href="#about">من نحن</a></li>
+                    <li><a href="#contact">تواصلي معنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>خدمة العملاء</h3>
+                <ul>
+                    <li><a href="#">سياسة الشحن</a></li>
+                    <li><a href="#">الاستبدال والاسترجاع</a></li>
+                    <li><a href="#">الأسئلة الشائعة</a></li>
+                    <li><a href="#">سياسة الخصوصية</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>طرق الدفع</h3>
+                <div class="payment-methods">
+                    <span>💳 فيزا</span>
+                    <span>💳 ماستركارد</span>
+                    <span>📱 فودافون كاش</span>
+                    <span>💰 الدفع عند الاستلام</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 ديفورا Dévora - جميع الحقوق محفوظة 💖</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>🛍️ سلة التسوق</h3>
+                <button class="close-cart" id="closeCart">✕</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">سلتك فارغة حالياً 🛍️</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>الإجمالي:</span>
+                    <span id="cartTotal">0 ج.م</span>
+                </div>
+                <button class="btn-primary" id="checkoutBtn">إتمام الطلب 💳</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="d.js"></script>
+</body>
+</html>
